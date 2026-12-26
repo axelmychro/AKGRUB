@@ -19,7 +19,7 @@ in
       grub = {
         enable = true;
         font = "${pkgs.nerd-fonts.go-mono}/share/fonts/truetype/NerdFonts/GoMono/GoMonoNerdFont-Regular.ttf";
-        fontSize = 16;
+        fontSize = 24;
         splashMode = "normal";
       };
     };
