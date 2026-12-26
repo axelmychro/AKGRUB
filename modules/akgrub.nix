@@ -1,9 +1,16 @@
-{ config, lib, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 let
   inherit (lib) mkEnableOption mkIf;
   cfg = config.boot.loader.akgrub;
 in
 {
+  imports = [ ../themes ];
+
   options.boot.loader.akgrub.enable = mkEnableOption "GNU GRUB but Arknights (and Endfield too).";
 
   config = mkIf cfg.enable {
@@ -11,12 +18,8 @@ in
       systemd-boot.enable = false;
       grub = {
         enable = true;
-
-        backgroundColor = "#ffffff";
-        theme = "";
-        font = "";
+        font = "${pkgs.nerd-fonts.go-mono}/share/fonts/truetype/NerdFonts/GoMono/GoMonoNerdFont-Regular.ttf";
         fontSize = 16;
-        splashImage = null;
         splashMode = "normal";
       };
     };

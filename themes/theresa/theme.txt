@@ -1,0 +1,51 @@
+# GRUB2 Theme Configuration: Arknights_Theresa
+# Creat By Booker786: https://space.bilibili.com/113589678
+# Target Resolution: 1920x1080 (16:9)
+
+desktop-image: "background.png"
+desktop-color: "#0B0E14"
+
++ boot_menu {
+  id = "main_menu"
+  left = 3%
+  top = 20%
+  width = 23%
+  height = 57%
+  item_font = "Mojangles Regular 16"
+  item_color = "#E3E2E6"
+  selected_item_color = "#FFB9D3"
+  item_height = 42
+  item_padding = 8
+  item_spacing = 8
+  item_icon_space = 12
+  icon_width = 42
+  icon_height = 42
+  menu_pixmap_style = "menu_frame_*.png"
+  selected_item_pixmap_style = "select_*.png"
+  scrollbar = false
+  scrollbar_frame = "scrollbar_frame_*.png"
+  scrollbar_thumb = "scrollbar_thumb_*.png"
+  scrollbar_slice = "east"
+  scrollbar_width = 16
+  scrollbar_thumb_overlay = false
+  scrollbar_left_pad = 2
+  scrollbar_right_pad = 0
+  scrollbar_top_pad = 0
+  scrollbar_bottom_pad = 0
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 3%
+  top = 74%
+  width = 23%
+  height = 4%
+  text = "当前选中系统将会在 %d 秒后启动"
+  font = "Mojangles Regular 16"
+  fg_color = "#CF5689"
+  bg_color = "#232834"
+  border_color = "#4B5563"
+  text_color = "#E3E2E6"
+  highlight_overlay = false
+}
+
