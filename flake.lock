@@ -6,11 +6,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798699601,
-        "narHash": "sha256-NAS1BFV9MmDRqK4gaOTnrXaJ96F1rs0gdbYfdM+RGAU=",
+        "lastModified": 1798730311,
+        "narHash": "sha256-ErbpWt6AfpdLcNVAbqJlob6HSi7rrKPCwVkRPRlldRs=",
         "owner": "axelmychro",
         "repo": "devel",
-        "rev": "b176d15428b92f83e9ce3461996baf607807460e",
+        "rev": "add50eea544cc92fe0967ed5a3daa201307fe127",
         "type": "github"
       },
       "original": {
