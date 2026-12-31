@@ -1,16 +1,17 @@
 #!/usr/bin/env -S just --justfile
 
-default: refresh
+[group('check')]
+check-flake:
+    just --fmt
+    nix fmt
+    nix flake check
 
-refresh-git:
+[group('dev')]
+stage-changes:
     git reset
     git add --all
-refresh:
-    just --fmt
-    nix flake check
-    nix fmt
-    just refresh-git
 
+[group('update')]
 update-flake:
     nix flake update
-    just refresh-git
+    just stage-changes
